@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arkanoide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <h1>ARKANOIDE</h1>
+    <div class="hud">
+      <div>Pontos: <span id="score">0</span></div>
+      <div>Vidas: <span id="lives">3</span></div>
+      <div>Fase: <span id="level">1</span></div>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="game" width="800" height="600"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">ARKANOIDE</h2>
+        <p id="overlay-text">Use as setas ou o mouse para mover a raquete.<br>Pressione ESPAÇO ou clique para lançar a bola.</p>
+        <button id="overlay-btn">Iniciar Jogo</button>
+      </div>
+    </div>
+    <p class="hint">← → ou mouse: mover · ESPAÇO/clique: lançar · P: pausar</p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
